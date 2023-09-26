@@ -15,3 +15,4 @@
 # GAP 
 
 # Mesures
+Le discriminator du Bundle n'est pas correct https://github.com/ansforge/IG-fhir-mesures-de-sante/issues/65
