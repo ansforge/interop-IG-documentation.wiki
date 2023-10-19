@@ -9,7 +9,10 @@ https://build.fhir.org/ig/HL7/CDA-core-2.0//index.html
 
 # CCDA on FHIR
 
-CCDA on FHIR transforme le CDA en FHIR avec la ressource Composition. Il contient des mappings ainsi que les outils.
+CCDA on FHIR transforme le CDA en FHIR avec la ressource Composition. 
+Cet IG contient des mappings CCDA-FHIR, et les outils associés. Cependant, ces mappings ne concernent pas avec CDA.
+(CDA ne semble plus être utilisé aux US ?)
+
 http://build.fhir.org/ig/HL7/ccda-on-fhir/
 
 
