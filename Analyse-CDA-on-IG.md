@@ -1,0 +1,17 @@
+# Guide d'implémentation CDA
+
+Le guide d'implémentation CDA modélise le ClinicalDocument CDA + types complexes + types primitifs en utilisant les modèles logiques FHIR
+https://build.fhir.org/ig/HL7/CDA-core-2.0//index.html
+
+
+# CCDA on FHIR
+
+CCDA on FHIR transforme le CDA en FHIR avec la ressource Composition. Il contient des mappings ainsi que les outils.
+http://build.fhir.org/ig/HL7/ccda-on-fhir/
+
+
+# Exemples de projets
+
+https://github.com/HL7/cda-eyecare
+https://github.com/HL7/CDA-phcr-rr-1.1.0
+https://github.com/HL7/CDA-ems-patient-care-report
