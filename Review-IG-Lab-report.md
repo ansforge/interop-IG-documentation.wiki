@@ -1,4 +1,5 @@
 Gouvernance
+
 * (TD) Le délai de concertation d’un mois, c’est strictement impossible d’avoir une concertation aussi courte.
 * (TD) Le mandat d’HL7 Europe : pourquoi HL7 Europe travaille dans son coin, et pas avec HL7 International ?
 * (TD) Pourquoi ne pas être reparti du modèle IHE XD-LAB qui a été largement implémenté par les industriels et eu Europe ? pourquoi ne pas tenter au moins un alignement / mapping entre ces deux modèles de documents ?
@@ -6,6 +7,7 @@ Gouvernance
 * (NR) Eclaircir le lien HL7 Europe / UE - EHDS - MyHealth@Eu
 
 En détail sur le profil:
+
 * (TD) Le profil pré adopte de liens / règles R5 alors qu’il est basé sur R4. Comment vont se comporter les librairies FHIR ?
 --> (NR) On reste conforme R4, il s'agit juste d'une extension mimant R5 + une règle narrative de R5 qui ont été rajoutés, donc pas de problèmes sur les librairies FHIR
 
@@ -16,4 +18,5 @@ En détail sur le profil:
 --> (NR) A priori, ils en parleront lors du WGM de janvier à Athènes (cf https://www.hl7.eu/wgm2024/index.html)
 
 Fonctionnel
+
 * (TD) Quel est le gain métier par apport au document IHE XD-LAB ?
