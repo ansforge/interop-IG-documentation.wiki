@@ -9,13 +9,10 @@ Gouvernance
 En détail sur le profil:
 
 * (TD) Le profil pré adopte de liens / règles R5 alors qu’il est basé sur R4. Comment vont se comporter les librairies FHIR ?
---> (NR) On reste conforme R4, il s'agit juste d'une extension mimant R5 + une règle narrative de R5 qui ont été rajoutés, donc pas de problèmes sur les librairies FHIR
-
+(NR) --> On reste conforme R4, il s'agit juste d'une extension mimant R5 + une règle narrative de R5 qui ont été rajoutés, donc pas de problèmes sur les librairies FHIR
 * (TD) Il existe de nombreux slices sur le profil qui éloignent les artefacts des ressources de base
 * (TD) Il serait souhaitable de faire un alignement entre le document CDA IHE XD-LAB (le CR-BIO en France) et ce document FHIR.
-
-* (TD) Où sont les tests ? les projectathons / connectathons ?
---> (NR) A priori, ils en parleront lors du WGM de janvier à Athènes (cf https://www.hl7.eu/wgm2024/index.html)
+* (TD) Où sont les tests ? les projectathons / connectathons ? (NR) -->  A priori, ils en parleront lors du WGM de janvier à Athènes (cf https://www.hl7.eu/wgm2024/index.html)
 
 Fonctionnel
 
