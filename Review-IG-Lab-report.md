@@ -11,7 +11,7 @@ En détail sur le profil:
 * (TD) Le profil pré adopte de liens / règles R5 alors qu’il est basé sur R4. Comment vont se comporter les librairies FHIR ?
 (NR) --> On reste conforme R4, il s'agit juste d'une extension mimant R5 + une règle narrative de R5 qui ont été rajoutés, donc pas de problèmes sur les librairies FHIR
 * (TD) Il existe de nombreux slices sur le profil qui éloignent les artefacts des ressources de base
-* (TD) Il serait souhaitable de faire un alignement entre le document CDA IHE XD-LAB (le CR-BIO en France) et ce document FHIR. (NR) --> semble être traité
+* (TD) Il serait souhaitable de faire un alignement entre le document CDA IHE XD-LAB (le CR-BIO en France) et ce document FHIR. (NR) --> semble être traité (cf https://hl7.eu/fhir/laboratory/design-choice.html#laboratory-report-as-hl7-fhir-document)
 
 ![image](https://github.com/ansforge/IG-documentation/assets/48218773/9d300ba2-3090-4b56-8ee3-ec5cd40636f9)
 
