@@ -6,6 +6,7 @@ https://build.fhir.org/ig/HL7/CDA-core-2.0//index.html
 - [ ] Est-ce que le modèle logique permet une validation de la conformité des CDA ?
 - [ ] Est-ce qu'il est possible d'automatiser la création des modèles logiques à partir des templates ?
 
+Utilisation de FHIR R5
 
 # CCDA on FHIR
 
@@ -20,3 +21,4 @@ http://build.fhir.org/ig/HL7/ccda-on-fhir/
 https://github.com/HL7/cda-eyecare
 https://github.com/HL7/CDA-phcr-rr-1.1.0
 https://github.com/HL7/CDA-ems-patient-care-report
+https://github.com/ahdis/artdecor2ig
