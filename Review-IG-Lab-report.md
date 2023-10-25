@@ -14,6 +14,8 @@ En détail sur le profil:
 * (TD) Il serait souhaitable de faire un alignement entre le document CDA IHE XD-LAB (le CR-BIO en France) et ce document FHIR. (NR) --> semble être traité (cf https://hl7.eu/fhir/laboratory/design-choice.html#laboratory-report-as-hl7-fhir-document)
 
 ![image](https://github.com/ansforge/IG-documentation/assets/48218773/9d300ba2-3090-4b56-8ee3-ec5cd40636f9)
+![image](https://github.com/ansforge/IG-documentation/assets/48218773/6ce95ecd-88f2-4365-80ba-289c1da3ae2b)
+
 
 * (TD) Où sont les tests ? les projectathons / connectathons ? (NR) -->  A priori, ils en parleront lors du WGM de janvier à Athènes (cf https://www.hl7.eu/wgm2024/index.html)
 
