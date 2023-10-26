@@ -17,8 +17,16 @@ En détail sur le profil:
 ![image](https://github.com/ansforge/IG-documentation/assets/48218773/6ce95ecd-88f2-4365-80ba-289c1da3ae2b)
 
 
-* (TD) Où sont les tests ? les projectathons / connectathons ? (NR) -->  A priori, ils en parleront lors du WGM de janvier à Athènes (cf https://www.hl7.eu/wgm2024/index.html)
+* (TD) Où sont les tests ? les projectathons / connectathons ? (NR) -->  A priori, ils en parleront lors du WGM de janvier à Athènes (cf https://www.hl7.eu/wgm2024/index.html) durant le "EU centric HL7 FHIR Marathon"
 
 Fonctionnel
 
 * (TD) Quel est le gain métier par apport au document IHE XD-LAB ?
+
+
+
+
+
+* Besoin de hiérarchiser tous les résultats (Chapitre :, sous-chapitre : ..., résultat général, (Batterie avec résultats unitaires) isolat, ou directement résultat unitaire)
+
+Commentaires à chaque niveau
