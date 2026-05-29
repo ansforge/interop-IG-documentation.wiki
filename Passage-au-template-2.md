@@ -18,6 +18,7 @@ Un dossier `translations` est automatiquement généré à la racine de l'IG.
 Créez des dossiers pour atteindre le répertoire `input/translations/en` et ajoutez-y les fichiers .po issus du dossier translations présent à la racine.
 Vous pouvez également rajouter des fichiers md dans `input/translations/en/pagecontent` pour traduire vos fichiers en markdown
 
+Cf. exemple d'arborescence ici : https://github.com/ansforge/IG-modele/tree/main/input/translations/en
 
 
 Note : 
