@@ -25,4 +25,10 @@ Note :
 - Il n'est pas possible d'avoir un IG uniquement en français pour l'instant, il faut obligatoirement rajouter l'anglais en deuxième langue.
 Cf. https://github.com/HL7/ig-template-base2/issues/14
 - Une traduction automatique utilisant l'IA, tout en gardant le français comme langue source, de référence, est en projet d'implémentation dans les workflows.
-- [déconseillé] En cas de blocage, vous pouvez fixer le template ig.ini à https://github.com/ansforge/IG-template/pull/32 pour restaurer l'ancienne version.
+- [déconseillé] En cas de blocage, vous pouvez fixer le template ig.ini à https://github.com/ansforge/IG-template/pull/32 pour utiliser l'ancienne version du template. La transition devra être faite à terme car le publisher va interdire l'usage du template 1. Cf message du publisher :
+
+
+```
+This content depends on fhir.base.template which is no longer considered secure to use
+See Security notification at https://www.fhir.org/guides/security-notices/2026-03-npm-dependencies.html
+ ```
