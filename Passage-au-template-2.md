@@ -25,3 +25,4 @@ Note :
 - Il n'est pas possible d'avoir un IG uniquement en français pour l'instant, il faut obligatoirement rajouter l'anglais en deuxième langue.
 Cf. https://github.com/HL7/ig-template-base2/issues/14
 - Une traduction automatique utilisant l'IA, tout en gardant le français comme langue source, de référence, est en projet d'implémentation dans les workflows.
+- [déconseillé] En cas de blocage, vous pouvez fixer le template ig.ini à https://github.com/ansforge/IG-template/pull/32 pour restaurer l'ancienne version.
