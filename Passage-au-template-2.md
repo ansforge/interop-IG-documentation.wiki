@@ -1,6 +1,6 @@
 # ig.ini
 
-Vérifier qu'il y a bien la ligne :
+Vérifier qu'il y ait bien la ligne :
 template = https://github.com/ansforge/IG-template/
 
 # sushi-config
