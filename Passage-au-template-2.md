@@ -5,10 +5,9 @@ template = https://github.com/ansforge/IG-template/
 
 # Modifier le fichier "sushi-config.yaml" à la racine du repo
 
-1/ Le paramètre `jurisdiction` doit être présent
-2/ L'ensemble des `parameters`, y compris le paramètre path-expansion-params et le fichier associé
-Cf https://github.com/ansforge/IG-modele/blob/main/sushi-config.yaml et https://github.com/ansforge/IG-modele/blob/main/expansion-params.json
-3/ Le fichier translationinfo.md doit être présent dans le dossier pagecontent
+* Le paramètre `jurisdiction` doit être présent
+* L'ensemble des `parameters`, y compris le paramètre path-expansion-params et le fichier associé (cf https://github.com/ansforge/IG-modele/blob/main/sushi-config.yaml et https://github.com/ansforge/IG-modele/blob/main/expansion-params.json)
+* Le fichier translationinfo.md doit être présent dans le dossier pagecontent
 
 
 # Produire les traductions
