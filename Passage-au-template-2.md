@@ -26,6 +26,10 @@ Cf. https://github.com/HL7/ig-template-base2/issues/14
 - [déconseillé] En cas de blocage, vous pouvez fixer le template ig.ini à https://github.com/ansforge/IG-template/pull/32 pour utiliser l'ancienne version du template. La transition devra être faite à terme car le publisher va interdire l'usage du template 1. 
 
 
+Exemples de PR de migration : 
+- https://github.com/ansforge/IG-fhir-annuaire/pull/302
+- https://github.com/ansforge/IG-fhir-cercle-de-soins/pull/50
+
 Cf message du publisher :
 ```
 This content depends on fhir.base.template which is no longer considered secure to use
