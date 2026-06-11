@@ -47,7 +47,7 @@ See Security notification at https://www.fhir.org/guides/security-notices/2026-0
 
 **Versions affectées** : Toutes les versions publiées du publisher à ce jour (2.0.29 → 2.2.8).
 
-**Fix en attente** : PR à soumettre sur [`HL7/fhir-ig-publisher`](https://github.com/HL7/fhir-ig-publisher) pour re-propager le flag après la copie.
+**Fix en attente** : Issue ouverte sur [`HL7/fhir-ig-publisher#1321`](https://github.com/HL7/fhir-ig-publisher/issues/1321).
 
 **Contournement** : Passer `"multilanguage-format": false` dans le `config.json` du template ANS. Le paramètre `i18n-default-lang` continue de fonctionner pour le rendu en français.
 
