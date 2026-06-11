@@ -35,3 +35,6 @@ Cf message du publisher :
 This content depends on fhir.base.template which is no longer considered secure to use
 See Security notification at https://www.fhir.org/guides/security-notices/2026-03-npm-dependencies.html
  ```
+
+
+# Problématique connue
