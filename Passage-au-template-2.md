@@ -38,3 +38,17 @@ See Security notification at https://www.fhir.org/guides/security-notices/2026-0
 
 
 # Problématique connue
+
+## Dépendances multi-version (npm alias) — bug publisher
+
+**Symptôme** : erreur `Publishing Content Failed: Name 'hl7.fhir.fr.core' already exists` lors du build d'un IG utilisant deux versions d'un même package FHIR via la syntaxe npm alias (ex. `v110@npm:hl7.fhir.fr.core: 1.1.0`).
+
+**Cause** : Le template ANS active `"multilanguage-format": true` dans son `config.json`, ce qui déclenche la génération de paquets NPM de langue dans le publisher. Cette génération crée une copie interne de l'`ImplementationGuide` (`copyToLanguage()`) qui perd le flag anti-doublon (`IG_DEP_ALIASED`) positionné pour les dépendances aliasées — ce flag est stocké dans des `UserData` Java qui ne sont pas préservées lors d'un `copy()`.
+
+**Versions affectées** : Toutes les versions publiées du publisher à ce jour (2.0.29 → 2.2.8).
+
+**Fix en attente** : PR à soumettre sur [`HL7/fhir-ig-publisher`](https://github.com/HL7/fhir-ig-publisher) pour re-propager le flag après la copie.
+
+**Contournement** : Passer `"multilanguage-format": false` dans le `config.json` du template ANS. Le paramètre `i18n-default-lang` continue de fonctionner pour le rendu en français.
+
+*Analyse complète : [IG-fhir-service-acces-aux-soins#130](https://github.com/ansforge/IG-fhir-service-acces-aux-soins/pull/130)*
