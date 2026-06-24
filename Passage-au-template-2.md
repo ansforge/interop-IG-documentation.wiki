@@ -52,3 +52,12 @@ See Security notification at https://www.fhir.org/guides/security-notices/2026-0
 **Contournement** : Passer `"multilanguage-format": false` dans le `config.json` du template ANS. Le paramètre `i18n-default-lang` continue de fonctionner pour le rendu en français.
 
 *Analyse complète : [IG-fhir-service-acces-aux-soins#130](https://github.com/ansforge/IG-fhir-service-acces-aux-soins/pull/130)*
+
+
+# Erreur sur la page downloads
+
+<img width="1177" height="243" alt="image" src="https://github.com/user-attachments/assets/b2f94ff2-e26a-49dc-ab83-860ec833b052" />
+
+Le changement d'arborescence de fichiers engendré par le support du multilingue crée cette erreur car les fichiers en téléchargement ne sont pas accessibles au même endroit.
+Il suffit de rajouter "../[...]" devant les noms des fichiers pour résoudre les pbs.
+Cf. https://github.com/ansforge/IG-modele/blob/main/input/pagecontent/annexe-downloads.md
