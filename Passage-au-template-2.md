@@ -54,7 +54,7 @@ See Security notification at https://www.fhir.org/guides/security-notices/2026-0
 *Analyse complète : [IG-fhir-service-acces-aux-soins#130](https://github.com/ansforge/IG-fhir-service-acces-aux-soins/pull/130)*
 
 
-# Erreur sur la page downloads
+## Erreur sur la page downloads
 
 <img width="1177" height="243" alt="image" src="https://github.com/user-attachments/assets/b2f94ff2-e26a-49dc-ab83-860ec833b052" />
 
